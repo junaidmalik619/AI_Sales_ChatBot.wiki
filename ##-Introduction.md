@@ -1,0 +1,1 @@
+This project contains a conversational AI bot designed with a specific focus on sales and sales prediction data. Built with Rasa, it incorporates machine learning capabilities to predict sales trends. The chatbot is also designed to handle various intents, such as greetings, sales queries, and more.
